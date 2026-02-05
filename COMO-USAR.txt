@@ -1,0 +1,221 @@
+═══════════════════════════════════════════════════════════
+  SITE DE PEDIDO DE NAMORO - ANA CLARA 🤍
+═══════════════════════════════════════════════════════════
+
+📋 CHECKLIST RÁPIDO:
+
+□ Adicionar 3 fotos (foto1.jpg, foto2.jpg, foto3.jpg)
+□ Adicionar música (musica.mp3) - OPCIONAL
+□ Personalizar textos no index.html
+□ Testar no navegador
+□ Testar no celular
+□ Enviar para ela! 💗
+
+═══════════════════════════════════════════════════════════
+
+🎯 PASSO A PASSO COMPLETO:
+
+1. ADICIONE AS FOTOS
+   ─────────────────
+   - Escolha 3 fotos especiais de vocês
+   - Renomeie para: foto1.jpg, foto2.jpg, foto3.jpg
+   - Coloque na mesma pasta do index.html
+   - Podem ser JPG, JPEG ou PNG
+   
+   💡 DICA: Use fotos de boa qualidade, mas não muito pesadas
+            (ideal: menos de 2MB cada)
+
+2. ADICIONE MÚSICA (OPCIONAL)
+   ──────────────────────────
+   - Escolha uma música romântica
+   - Renomeie para: musica.mp3
+   - Coloque na mesma pasta
+   - A música toca automaticamente na 2ª tela
+   
+   🎵 SUGESTÕES:
+   - Perfect - Ed Sheeran
+   - All of Me - John Legend
+   - A Thousand Years - Christina Perri
+   - Qualquer música especial para vocês!
+
+3. PERSONALIZE OS TEXTOS
+   ─────────────────────
+   Abra o arquivo index.html com Bloco de Notas e edite:
+   
+   SEÇÃO 1 (Abertura):
+   - Linha 35: Texto que aparece letra por letra
+   - Linha 36: Subtítulo
+   
+   SEÇÃO 2 (História):
+   - Linhas 43-52: 4 frases sobre como se conheceram
+   
+   SEÇÃO 3 (Momentos):
+   - Linhas 59-68: 3 frases sobre os momentos juntos
+   
+   SEÇÃO 4 (Galeria):
+   - Linhas 77, 82, 87: Textos que aparecem sobre cada foto
+   
+   SEÇÃO 5 (Carta):
+   - Arquivo script.js, linha 265: Texto da carta completa
+   
+   SEÇÃO 6 (Pedido):
+   - Linhas 105-106: Pergunta final
+
+4. TESTE NO NAVEGADOR
+   ───────────────────
+   - Clique duas vezes em index.html
+   - Navegue por todas as telas
+   - Teste os botões
+   - Veja se as fotos aparecem
+   - Teste a música
+   - Clique em vários lugares (aparecem corações!)
+
+5. TESTE NO CELULAR
+   ─────────────────
+   OPÇÃO A - Enviar arquivos:
+   - Envie todos os arquivos para seu celular
+   - Abra o index.html no navegador do celular
+   
+   OPÇÃO B - Hospedar online (recomendado):
+   - Veja instruções abaixo
+
+6. HOSPEDAR ONLINE (RECOMENDADO)
+   ─────────────────────────────
+   
+   MÉTODO MAIS FÁCIL - Netlify:
+   1. Acesse: netlify.com/drop
+   2. Arraste a pasta inteira
+   3. Receba um link instantâneo
+   4. Envie o link para ela!
+   
+   MÉTODO GRÁTIS PERMANENTE - GitHub Pages:
+   1. Crie conta no github.com
+   2. Crie novo repositório público
+   3. Faça upload de todos os arquivos
+   4. Vá em Settings → Pages
+   5. Ative Pages na branch main
+   6. Receba seu link permanente
+
+═══════════════════════════════════════════════════════════
+
+🎨 PERSONALIZAÇÕES AVANÇADAS:
+
+MUDAR CORES:
+- Abra style.css
+- Linhas 11-17: Paleta de cores
+- Mude os códigos de cor (#fde2e8, etc)
+
+MUDAR VELOCIDADE DAS ANIMAÇÕES:
+- Abra style.css
+- Procure por "animation-duration" ou "transition"
+- Ajuste os segundos (1s, 2s, etc)
+
+ADICIONAR MAIS FOTOS:
+- Abra index.html
+- Copie um bloco <div class="photo-card">
+- Cole e mude o nome da foto
+- Ajuste o CSS se necessário
+
+═══════════════════════════════════════════════════════════
+
+💡 DICAS IMPORTANTES:
+
+✓ Teste TUDO antes de enviar
+✓ Veja no celular (é onde ela provavelmente vai abrir)
+✓ Escolha fotos com significado real
+✓ Personalize os textos com suas palavras
+✓ Não deixe textos genéricos
+✓ A música é opcional mas adiciona muito!
+✓ Envie em um momento especial
+
+═══════════════════════════════════════════════════════════
+
+🎭 COMO FUNCIONA O SITE:
+
+TELA 1: Abertura cinematográfica
+- Texto aparece letra por letra
+- Botão para continuar
+
+TELA 2: Nossa história
+- 4 frases aparecem uma por uma
+- Música começa a tocar
+
+TELA 3: Momentos
+- Mais 3 frases sobre vocês
+- Transições suaves
+
+TELA 4: Galeria de fotos
+- 3 fotos com efeitos
+- Passe o mouse = zoom + texto
+- Clique = explosão de corações
+
+TELA 5: Carta do coração
+- Texto aparece como se estivesse sendo escrito
+- Fonte cursiva delicada
+
+TELA 6: O pedido
+- Pergunta final
+- 2 botões (ambos levam para celebração)
+
+TELA 7: Celebração
+- Explosão de corações
+- Confete caindo
+- Música aumenta
+- Mensagem final
+
+═══════════════════════════════════════════════════════════
+
+🎯 INTERAÇÕES ESPECIAIS:
+
+- Clique em qualquer lugar → Partículas aparecem
+- Passe o mouse nas fotos → Zoom + brilho
+- Clique nas fotos → Explosão de corações
+- Botões → Pulsam e brilham
+- Mouse → Brilho suave segue o cursor
+- Música → Controle no canto superior direito (🎵)
+
+═══════════════════════════════════════════════════════════
+
+❓ PROBLEMAS COMUNS:
+
+FOTOS NÃO APARECEM:
+- Verifique se os nomes estão corretos (foto1.jpg, etc)
+- Verifique se estão na mesma pasta do index.html
+- Tente com letras minúsculas
+
+MÚSICA NÃO TOCA:
+- Alguns navegadores bloqueiam áudio automático
+- Clique no ícone 🎵 no canto superior direito
+- Verifique se o arquivo é musica.mp3
+
+SITE NÃO ABRE NO CELULAR:
+- Hospede online (Netlify ou GitHub Pages)
+- Ou envie TODOS os arquivos (HTML, CSS, JS, fotos, música)
+
+ANIMAÇÕES LENTAS:
+- Reduza o tamanho das fotos
+- Use fotos menores que 2MB
+
+═══════════════════════════════════════════════════════════
+
+📱 COMPATIBILIDADE:
+
+✓ Chrome (Desktop e Mobile)
+✓ Firefox (Desktop e Mobile)
+✓ Safari (Desktop e Mobile)
+✓ Edge
+✓ Opera
+✓ Qualquer navegador moderno
+
+═══════════════════════════════════════════════════════════
+
+💝 BOA SORTE!
+
+Espero que ela diga sim! 🤍
+
+Tudo foi feito com muito cuidado para transmitir
+um sentimento verdadeiro e delicado.
+
+Personalize com suas palavras e torne único.
+
+═══════════════════════════════════════════════════════════
